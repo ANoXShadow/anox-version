@@ -10,8 +10,8 @@
     "changelog": "Change Something"
   },
   "anox_kountry_fried_chicken": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "download": "https://github.com/ANoXShadow/anox_kountry_fried_chicken/releases/latest",
-    "changelog": "Something."
+    "changelog": "Simplified furniture and rack meshes, reduced cooking effects at distance and optimized interaction checks."
   }
 }
