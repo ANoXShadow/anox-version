@@ -13,5 +13,10 @@
     "version": "1.0.1",
     "download": "https://github.com/ANoXShadow/anox_kountry_fried_chicken/releases/latest",
     "changelog": "Something"
+  },
+  "anox_taco_hell": {
+    "version": "1.1.2",
+    "download": "https://github.com/ANoXShadow/anox_taco_hell/releases/latest",
+    "changelog": "Added startup version checks, interaction hooks and per-object event and ID examples."
   }
 }
