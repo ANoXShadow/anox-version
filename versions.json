@@ -18,5 +18,10 @@
     "version": "1.0.0",
     "download": "https://github.com/ANoXShadow/anox_taco_hell/releases/latest",
     "changelog": "Something."
+  },
+  "anox_mcronalds": {
+    "version": "1.0.0",
+    "download": "https://github.com/ANoXShadow/anox_mcronalds/releases",
+    "changelog": "Stable baseline"
   }
 }
