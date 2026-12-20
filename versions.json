@@ -11,17 +11,17 @@
   },
   "anox_kountry_fried_chicken": {
     "version": "1.0.0",
-    "download": "https://github.com/ANoXShadow/anox_kountry_fried_chicken/releases/latest",
+    "download": "https://github.com/ANoXShadow/anox-version",
     "changelog": "Something"
   },
   "anox_taco_hell": {
     "version": "1.0.0",
-    "download": "https://github.com/ANoXShadow/anox_taco_hell/releases/latest",
+    "download": "https://github.com/ANoXShadow/anox-version",
     "changelog": "Something."
   },
   "anox_mcronalds": {
     "version": "1.0.0",
-    "download": "https://github.com/ANoXShadow/anox_mcronalds/releases",
+    "download": "https://github.com/ANoXShadow/anox-version",
     "changelog": "Stable baseline"
   }
 }
